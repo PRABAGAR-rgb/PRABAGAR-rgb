@@ -89,36 +89,18 @@
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=PRABAGAR-rgb&show_icons=true&theme=omni&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=ffffff&bg_color=1a1b27" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PRABAGAR-rgb&layout=compact&theme=omni&hide_border=true&title_color=EF93C4&text_color=ffffff&bg_color=1a1b27" />
-</p>
+<div align="center">
 
----
+<img src="https://github-readme-stats.vercel.app/api?username=PRABAGAR-rgb&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=8B5CF6&text_color=c9d1d9" width="49%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=PRABAGAR-rgb&theme=tokyonight&hide_border=true&background=0d1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="49%"/>
 
-## 🔥 GitHub Streak
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PRABAGAR-rgb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9" width="49%"/>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=PRABAGAR-rgb&theme=omni&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=ffffff&background=1a1b27" alt="GitHub Streak Stats"/>
-</p>
+</div>
 
 ---
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PRABAGAR-rgb&bg_color=1a1b27&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/PRABAGAR-rgb/PRABAGAR-rgb/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
-</p>
 
 <!--
 =========================================================
@@ -222,21 +204,35 @@ Practiced writing clean, reusable code and debugging programs to solve real-worl
 
 <p align="center">
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+<a href="https://www.linkedin.com/in/prabagar-c-8ab9a12a2/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://www.instagram.com/YOUR-INSTAGRAM-USERNAME/">
+<a href="https://www.instagram.com/xx_.mr_smoker._xx/">
   <img src="https://img.shields.io/badge/Instagram-Follow-EF93C4?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
-<a href="mailto:YOUR-EMAIL@gmail.com">
+<a href="mailto:prabha2004prabha@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </p>
 
 ---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PRABAGAR-rgb&bg_color=1a1b27&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PRABAGAR-rgb/PRABAGAR-rgb/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
+</p>
 
 ## 💭 Developer Quote
 
