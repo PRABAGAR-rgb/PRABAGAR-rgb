@@ -193,8 +193,7 @@ jobs:
 
 - **Foundations of Cybersecurity** — Coursera (2026)
 - **Cloud Computing** — Microsoft (2026)
-- **Machine Learning** — NoviTech (2025) · Certificate ID: `NT_B4ML319`
-- **Artificial Intelligence** — Novi Tech (2024) · Certificate ID: `NT_B12AI148`
+- **Course on Java** — LIVEWIRE salem (2025) · Credential ID: `CO250222Z447301`
 
 ---
 
