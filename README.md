@@ -171,10 +171,10 @@ jobs:
 **Java Intern** · LIVEWIRE salem  
 `Feb 2025 — Aug 2025`
 
-Built a strong foundation in Core Java: OOP (inheritance, polymorphism, encapsulation, abstraction),
+  - Built a strong foundation in Core Java: OOP (inheritance, polymorphism, encapsulation, abstraction),
  collections, exception handling, multithreading, and file I/O.
-Developed console-based and database-driven applications using Java and JDBC with SQL.
-Practiced writing clean, reusable code and debugging programs to solve real-world problems.
+  -  Developed console-based and database-driven applications using Java and JDBC with SQL.
+  -  Practiced writing clean, reusable code and debugging programs to solve real-world problems.
 
 `React.js` `Node.js` `SQL` `JDBC` `Git` `GitHub`
 
