@@ -193,6 +193,7 @@ jobs:
 
 - **Foundations of Cybersecurity** — Coursera (2026)
 - **Cloud Computing** — Microsoft (2026)
+- **Foundations for Understanding AL** — IBM SkillsBuild (2026)
 - **Course on Java** — LIVEWIRE salem (2025) · Credential ID: `CO250222Z447301`
 
 ---
