@@ -28,7 +28,7 @@
 
 ```yaml
 name: "[Prabagar C]"
-role: "[ Java Developer · Full Stack Developer · Software Developer]"
+role: "[ Java Developer · Web Developer · Software Developer]"
 focus: "[Building practical, maintainable software and AI-driven applications]"
 mindset: "[Clean architecture, problem solving, and continuous technical growth]"
 ```
