@@ -1,172 +1,139 @@
-<!-- ===================================================== -->
-<!--                  PROFILE BANNER                       -->
-<!-- ===================================================== -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=EF93C4&height=200&section=header&text=PRABAGAR%20C&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=F8BBD0&height=200&section=header&text=PRABAGAR%20C&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <img alt="Profile Banner" src="https://capsule-render.vercel.app/api?type=waving&color=EF93C4&height=200&section=header&text=PRABAGAR%20C&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-</picture>
-
 <div align="center">
 
-# Hey there, I'm PRABAGAR C 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Prabagar%20C%&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Java%20Developer%20%7C%20Web%20Developer&descAlignY=58&descSize=18" alt="Prabagar C profile banner" />
 
-###  Aspiring Software Developer | Java Developer | Web Developer
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=600&lines=Passionate+Software+Developer;Java+%26+Web+Development+Enthusiast;Building+Projects+and+Learning+Every+Day;Turning+Ideas+Into+Reality!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Passionate+Software+Developer;Java+Web+Development+Enthusiast;Buildin+Project+and+Learning+Everyday;Turning+Ideas+Into+Reality!" alt="Typing animation" />
 
 <br/>
 
-<a href="https://github.com/PRABAGAR-rgb">
-  <img src="https://img.shields.io/github/followers/PRABAGAR-rgb?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1a1b27" />
-</a>
-<a href="https://github.com/PRABAGAR-rgb?tab=repositories">
-  <img src="https://img.shields.io/github/stars/PRABAGAR-rgb?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=1a1b27" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=PRABAGAR-rgb&label=Profile%20Views&color=FF69B4&style=for-the-badge" />
+![Degree](https://img.shields.io/badge/Degree-%5BB.Tech%20Information%20Technology%5D-6D28D9?style=for-the-badge&logo=googlescholar&logoColor=white)
+![Location](https://img.shields.io/badge/Location-%5BChennai%2C%20TamilNadu%5D-4C1D95?style=for-the-badge&logo=googlemaps&logoColor=white)
 
-<br/><br/>
+<br/>
 
----
 
-## 💫 About Me
+![Profile Views](https://komarev.com/ghpvc/?username=PRABAGAR-rgb&color=6D28D9&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/PRABAGAR-rgb?style=for-the-badge&color=7C3AED&labelColor=1a1a2e)
+![Stars](https://img.shields.io/github/stars/PRABAGAR-rgb?style=for-the-badge&color=8B5CF6&labelColor=1a1a2e)
 
-<table>
-<tr>
-<td width="65%" valign="middle">
+</div>
 
-### 👨‍💻 Who Am I?
-
--  I'm **PRABAGAR C**, an aspiring Software Developer.
--  Passionate about Java Development and Web Technologies.
--  Currently improving my programming and problem-solving skills.
--  Interested in building real-world software applications.
--  Exploring new technologies and development tools.
--  Goal: Become a skilled Full Stack Developer.
--  Fun fact: I believe consistency is the key to success!
-
-### 💡 My Philosophy
-
-> "Great things are done by a series of small things brought together."
-
-</td>
-<td width="35%" align="center" valign="middle">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding Animation"/>
-
-</td>
-</tr>
-</table>
+<br/>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🧠 About Me
 
-### 💻 Programming Languages
+<div align="center">
+
+```yaml
+name: "[Prabagar C]"
+role: "[ Java Developer · Full Stack Developer · Software Developer]"
+focus: "[Building practical, maintainable software and AI-driven applications]"
+mindset: "[Clean architecture, problem solving, and continuous technical growth]"
+```
+
+</div>
+
+I’m an Information Technology student with hands-on experience in Java, object-oriented programming, Java web applications, SQL, and MongoDB. I’ve built an AI-based Product Recommendation System using user behavior and collaborative filtering. I enjoy creating practical projects, solving problems step by step, and writing clear, maintainable code. I’m seeking entry-level opportunities in software development, Java development, or AI-based applications.
+
+**🔭 Open to:** Software Developer  · Java Developer · Web Developer
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,c,cpp,js" />
 </p>
 
-### 🌐 Web Development
+
+**Web Development**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express" />
 </p>
 
-### 🗄️ Database & Backend
+**Backend & Databases**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,mongodb,spring,hibernate" />
 </p>
 
-### ⚙️ Tools & Platforms
+
+**Tools**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,idea,postman,maven" />
 </p>
 
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=PRABAGAR-rgb&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=8B5CF6&text_color=c9d1d9" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=PRABAGAR-rgb&theme=tokyonight&hide_border=true&background=0d1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PRABAGAR-rgb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9" width="49%"/>
-
 </div>
-
----
-
-<!--
-=========================================================
-GITHUB ACTION: CONTRIBUTION SNAKE SETUP
-=========================================================
-
-1. Create a folder named .github/workflows
-2. Create a file named snake.yml
-3. Add the following GitHub Action workflow.
-4. Enable GitHub Actions in repository settings.
-5. Run the workflow to generate the snake animation.
-
-FILE: .github/workflows/snake.yml
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: PRABAGAR-rgb
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Push Snake to Output Branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-=========================================================
--->
 
 ---
 
 ## 🚀 Featured Projects
 
+<details>
+<summary><b>🔹 Smart Recruitment and Applicant Tracking System (ATS)</b></summary>
+<br/>
 
-<p align="center">
+A recruitment platform for managing job postings, candidate profiles, and application workflows. It provides role-based access for administrators, recruiters, and candidates.
 
-<a href="https://github.com/PRABAGAR-rgb">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=PRABAGAR-rgb&repo=PROJECT_1&theme=omni&hide_border=true&bg_color=1a1b27&title_color=EF93C4"/>
-</a>
+| Attribute | Details |
+|---|---|
+| **Stack** | React, Vite, Tailwind CSS, Java, Spring Boot, Spring Security, JWT, MySQL |
+| **Focus** | Recruitment workflows, role-based access control, and frontend-backend integration |
+| **Impact** | Supports job, candidate, and application management across multiple user roles |
 
-<a href="https://github.com/PRABAGAR-rgb">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=PRABAGAR-rgb&repo=PROJECT_2&theme=omni&hide_border=true&bg_color=1a1b27&title_color=EF93C4"/>
-</a>
+- Developed features for managing job postings, candidate profiles, and applications.
+- Implemented role-based access for super administrators, company administrators, recruiters, and candidates.
+- Integrated the React frontend with a Spring Boot backend and MySQL data management.
 
-</p>
+</details>
+
+<details>
+<summary><b>🔹 SWAG FASHION — E-Commerce Website</b></summary>
+<br/>
+
+A menswear e-commerce website for browsing products and collections, managing customer accounts, and viewing order history.
+
+| Attribute | Details |
+|---|---|
+| **Stack** | React, TypeScript, Vite, Node.js, Express.js, MySQL, CSS |
+| **Focus** | Product catalog and order workflows, including checkout validation and inventory updates |
+| **Impact** | Supports product, inventory, customer, and order management |
+
+- Built product catalog, collection, product detail, customer account, and order history features.
+- Developed an Express.js API connected to MySQL for managing products, inventory, customers, and orders.
+- Added checkout validation and inventory updates to the order workflow.
+
+</details>
+
+<details>
+<summary><b>🔹 [Project Three Name]</b></summary>
+<br/>
+
+[Briefly describe the project and the problem it solves.]
+
+| Attribute | Details |
+|---|---|
+| **Stack** | [Languages, frameworks, and tools] |
+| **Focus** | [Main feature or technical focus] |
+| **Impact** | [Measured outcome or project result] |
+| **Repository** | [Project repository URL] |
+
+- [Key contribution or feature]
+- [Technical implementation detail]
+- [Result, improvement, or learning]
+
+</details>
 
 ---
+
 ## 💼 Experience
 
 **Java Intern** · LIVEWIRE salem  
@@ -177,7 +144,7 @@ jobs:
   -  Developed console-based and database-driven applications using Java and JDBC with SQL.
   -  Practiced writing clean, reusable code and debugging programs to solve real-world problems.
 
-`React.js` `Node.js` `SQL` `JDBC` `Git` `GitHub`
+ `Java` `SQL` `JDBC` `Git` `GitHub`
 
 <br/>
 
@@ -190,75 +157,84 @@ jobs:
 `Java` `MySQL` `Git` `GitHub`
 
 ---
+
 ## 📜 Certifications
 
-- **Foundations of Cybersecurity** — Coursera (2026)
-- **Cloud Computing** — Microsoft (2026)
-- **Foundations for Understanding AL** — IBM SkillsBuild (2026)
-- **Course on Java** — LIVEWIRE salem (2025) · Credential ID: `CO250222Z447301`
+- **Foundations of Cybersecurity** — Coursera (2026) 🗺️ [Verified certificate](https://coursera.org/verify/K3AC1GSTI1H3)
+- **Cloud Computing** — Microsoft (2026) 🗺️ [Verified certificate](https://lnkd.in/gWwsQaTm)
+- **Foundations for Understanding AL** — IBM SkillsBuild (2026) 🗺️ [Verified certificate](https://www.credly.com/go/3luZeWdv)
+- **Course on Java** — LIVEWIRE Salem (2025) · Credential ID: `CO250222Z447301` 🗺️ [Verified certificate](https://drive.google.com/file/d/1v4GwqTljLMWXKkm6OyjlxEhmyP2J3qkU/view?)
+
+---
+
+## 💻 Coding Profiles
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-PRABAGAR--rgb-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PRABAGAR-rgb)
+[![LeetCode](https://img.shields.io/badge/LeetCode-PRABAGAR-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/wnQ1hCRvaB/)
+[![SoloLearn](https://img.shields.io/badge/SoloLearn-Profile-149EF2?style=for-the-badge&logo=sololearn&logoColor=white)](https://www.sololearn.com/en/profile/37958039)
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=PRABAGAR-rgb&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=8B5CF6&text_color=c9d1d9" alt="GitHub statistics" />
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=PRABAGAR-rgb&theme=tokyonight&hide_border=true&background=0d1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub contribution streak" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PRABAGAR-rgb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9" alt="Most used programming languages" />
+
+</div>
 
 ---
 
 
+## 🎯 Current Focus
 
-## 🌐 Connect With Me
+```yaml
+learning:
+  - "[Skill or subject 1]"
+  - "[Skill or subject 2]"
+  - "[Skill or subject 3]"
 
-<p align="center">
+building:
+  - "[Smart Recruitment & Applicant Tracking System(ATS)]"
+  - "[Project or application 2]"
 
-<a href="https://www.linkedin.com/in/prabagar-c-8ab9a12a2/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.instagram.com/xx_.mr_smoker._xx/">
-  <img src="https://img.shields.io/badge/Instagram-Follow-EF93C4?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="mailto:prabha2004prabha@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PRABAGAR-rgb&bg_color=1a1b27&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
-</p>
+open_to:
+  - "[Software Developer]"
+  - "[Java Developer]"
+  - "[Web Developer]"
+```
 
 ---
 
-## 🐍 Contribution Snake
+## 📫 Connect
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/PRABAGAR-rgb/PRABAGAR-rgb/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
-</p>
-
-## 💭 Developer Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=omni" alt="Random Developer Quote"/>
-</p>
+<div align="center">
+  <a href="https://www.linkedin.com/in/prabagar-c-8ab9a12a2/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:prabha2004prabha@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-EF93C4?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+   <a href="https://www.instagram.com/xx_.mr_smoker._xx/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-EF93C4?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</div>
 
 ---
 
 <div align="center">
 
-###  Thanks for Visiting My Profile!
+*"[Add a short personal quote or motto here.]"*
 
-**If you like my work, consider giving my repositories a ⭐**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=500&lines=Keep+Learning+%F0%9F%93%9A;Keep+Building+%F0%9F%9A%80;Keep+Growing+%F0%9F%92%97" alt="Footer Typing Animation"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer banner" />
 
 </div>
-
-<!-- ===================================================== -->
-<!--                     FOOTER                            -->
-<!-- ===================================================== -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&animation=fadeIn" width="100%" />
-
-<p align="center">
- 
-</p>
