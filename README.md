@@ -160,10 +160,8 @@ A menswear e-commerce website for browsing products and collections, managing cu
 
 ## 📜 Certifications
 
-- **Foundations of Cybersecurity** — Coursera (2026) 🗺️ [Verified certificate](https://coursera.org/verify/K3AC1GSTI1H3)
-- **Cloud Computing** — Microsoft (2026) 🗺️ [Verified certificate](https://lnkd.in/gWwsQaTm)
-- **Foundations for Understanding AL** — IBM SkillsBuild (2026) 🗺️ [Verified certificate](https://www.credly.com/go/3luZeWdv)
 - **Course on Java** — LIVEWIRE Salem (2025) · Credential ID: `CO250222Z447301` 🗺️ [Verified certificate](https://drive.google.com/file/d/1v4GwqTljLMWXKkm6OyjlxEhmyP2J3qkU/view?)
+- **Foundations of Cybersecurity** — Coursera (2026) 🗺️ [Verified certificate](https://coursera.org/verify/K3AC1GSTI1H3)
 
 ---
 
