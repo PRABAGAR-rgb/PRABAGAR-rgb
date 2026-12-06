@@ -113,25 +113,6 @@ A menswear e-commerce website for browsing products and collections, managing cu
 
 </details>
 
-<details>
-<summary><b>🔹 [Project Three Name]</b></summary>
-<br/>
-
-[Briefly describe the project and the problem it solves.]
-
-| Attribute | Details |
-|---|---|
-| **Stack** | [Languages, frameworks, and tools] |
-| **Focus** | [Main feature or technical focus] |
-| **Impact** | [Measured outcome or project result] |
-| **Repository** | [Project repository URL] |
-
-- [Key contribution or feature]
-- [Technical implementation detail]
-- [Result, improvement, or learning]
-
-</details>
-
 ---
 
 ## 💼 Experience
@@ -184,13 +165,13 @@ A menswear e-commerce website for browsing products and collections, managing cu
 
 ```yaml
 learning:
-  - "[Skill or subject 1]"
-  - "[Skill or subject 2]"
-  - "[Skill or subject 3]"
+  - "Java and Spring Boot"
+  - "REST APIs and backend development"
+  - "React and TypeScript"
 
 building:
-  - "[Smart Recruitment & Applicant Tracking System(ATS)]"
-  - "[Project or application 2]"
+  - "Smart Recruitment and Applicant Tracking System (ATS)"
+  - "SWAG FASHION E-Commerce Website"
 
 open_to:
   - "[Software Developer]"
