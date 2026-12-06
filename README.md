@@ -146,16 +146,6 @@ A menswear e-commerce website for browsing products and collections, managing cu
 
  `Java` `SQL` `JDBC` `Git` `GitHub`
 
-<br/>
-
-**Java Web Developer** · Odugaa Tech  
-`Mar 2025 — Apr 2025`
-
- - Engaged in learning Java programming fundamentals and Object-Oriented Programming principles.  
- - Developed a strong foundation in exception handling and problem-solving techniques.
-
-`Java` `MySQL` `Git` `GitHub`
-
 ---
 
 ## 📜 Certifications
