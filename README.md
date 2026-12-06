@@ -61,14 +61,14 @@ I’m an Information Technology student with hands-on experience in Java, object
 **Backend & Databases**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,spring,hibernate" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,spring" />
 </p>
 
 
 **Tools**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,idea,postman,maven" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,postman,maven" />
 </p>
 
 </div>
