@@ -131,10 +131,10 @@ A menswear e-commerce website for browsing products and collections, managing cu
 
 ## 📜 Certifications
 
-- **Course on Java** — LIVEWIRE Salem (2025) · Credential ID: `CO250222Z447301` 🗺️ [Verified certificate](https://drive.google.com/file/d/1v4GwqTljLMWXKkm6OyjlxEhmyP2J3qkU/view?)
-- **SoloLearn** — Coding Challenges & Certifications 🗺️ [Verified certificate](https://www.sololearn.com/certificates/CC-UJRMBUGR)
-- **freeCodeCamp** — Coding Challenges & Certifications 🗺️ [Verified certificate](https://freecodecamp.org/certification/prabagar-freecodecmap/foundational-c-sharp-with-microsoft)
-- **Foundations of Cybersecurity** — Coursera 🗺️ [Verified certificate](https://coursera.org/verify/K3AC1GSTI1H3)
+- **Course on Java** — LIVEWIRE Salem (2025) · Credential ID: `CO250222Z447301`  [🔗](https://drive.google.com/file/d/1v4GwqTljLMWXKkm6OyjlxEhmyP2J3qkU/view?)
+- **SoloLearn** — Coding Challenges & Certifications  [🔗](https://www.sololearn.com/certificates/CC-UJRMBUGR)
+- **freeCodeCamp** — Coding Challenges & Certifications  [🔗](https://freecodecamp.org/certification/prabagar-freecodecmap/foundational-c-sharp-with-microsoft)
+- **Foundations of Cybersecurity** — Coursera  [🔗](https://coursera.org/verify/K3AC1GSTI1H3)
 
 ---
 
