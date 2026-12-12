@@ -205,7 +205,7 @@ open_to:
 
 <div align="center">
 
-*"[Add a short personal quote or motto here.]"*
+*"["Building today, learning every day, and engineering tomorrow."]"*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer banner" />
 
