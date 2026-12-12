@@ -191,7 +191,7 @@ open_to:
   <a href="https://www.linkedin.com/in/prabagar-c-8ab9a12a2/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:prabha2004prabha@gmail.com">
+  <a href="mailto:prabagarc.dev@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://YOUR_PORTFOLIO_URL">
