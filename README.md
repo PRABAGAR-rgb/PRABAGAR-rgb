@@ -194,7 +194,7 @@ open_to:
   <a href="mailto:prabagarc.dev@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://YOUR_PORTFOLIO_URL">
+  <a href="https://portfolio-lac-gamma-88.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit-EF93C4?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
    <a href="https://www.instagram.com/xx_.mr_smoker._xx/">
